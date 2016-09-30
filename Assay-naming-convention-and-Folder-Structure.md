@@ -31,6 +31,19 @@
 ...iobox
     |---fcs (contains fcs files)
     |---assay (contains all the sec and sds_page files)
-    
+          |---input 
+                 |---jdoe
+                       |---GPCRUSC20160929EXP1_test.png (SDS_PAGE file to be uploaded)
+                       |---GPCRUSC20160929EXP1_1_size_exclusion.aia (SEC folder to be uploaded) 
+                             |---Signal1.cdf
+                             |---Signal2.cdf
+          |---failure (failed files stored here)
+          |---retry (attempts will be made to upload files in this folder)
+          |---success (successfully uploaded files are moved here)
+          |---transfer (Not used in current configuration)
+    |---config (contains configuration files)
+    |---log (contains log file)
+    |---reports (contains reports)
+                       
 
 ```
