@@ -1,13 +1,11 @@
-##Assay naming convention
-* SDS Page:
-
-  Folder: <userid> 
-
-  Example: jdoe
-
-  - The file must be placed under userid folder in IObox input folder
-   Filename: `<experiment_id>_<other_user_defined_attributes>.[jpeg|jpg|tiff|png]`
-   Examples: GPCRUSC20160929EXP1_test.png, NA_apples_and_oranges.tiff
+# SDS Page
+## Folder
+ - Pattern: <userid> 
+ - Example: jdoe
+ - The file must be placed under userid folder in IObox input folder
+## Filename
+  - Pattern:  `<experiment_id>_<other_user_defined_attributes>.[jpeg|jpg|tiff|png]`
+  - Examples: GPCRUSC20160929EXP1_test.png, NA_apples_and_oranges.tiff
   - If the `<experiment_id>` exist, the file will be associated with the `<experiment_id>`. 
   - <experiment_id> can be set to 'NA' if experiment_id is not available
 
