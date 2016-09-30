@@ -23,3 +23,14 @@
  - Example: Signal1.cdf
   - The iobox will check the <userid>. If it doesn't exist, the upload will fail. 
   - If the <experiment_id> and <container_id> exist, the file will be associated with the sample with <experiment_id> and <container_id> values. 
+
+***
+
+# Example Folder Structure
+```
+...iobox
+    |---fcs (contains fcs files)
+    |---assay (contains all the sec and sds_page files)
+    
+
+```
