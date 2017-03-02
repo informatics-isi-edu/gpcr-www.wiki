@@ -7,10 +7,10 @@
 
 ## Filename
   - Pattern: `<experiment_id>_<other_user_defined_attributes>.[jpeg|jpg|tiff|png]`
-  - Examples: `GPCRUSC20160929EXP1_test.png`, `NA_apples_and_oranges.tiff`
+  - Examples: `GPCRUSC20160929EXP1_test.png`, `apples_and_oranges.tiff`
   - Note: 
     - If the `<experiment_id>` exist, the file will be associated with the `<experiment_id>`. 
-    - `<experiment_id>` can be set to 'NA' if experiment_id is not available. However, users will have to login to the data browser later to set appropriate experiments associated with the assets. 
+    - If <experiment_id> is not provided or doesn't exist, the asset will be uploaded without any association. Users will have to login to the data browser later to set appropriate experiments associated with the assets. 
 
 ***
 
@@ -22,11 +22,11 @@
 
 
 ## SEC Filename
- - Pattern: `<experiment_id>_<well_id>_<other_user_defined_attributes>.aia/<signal>.cdf`
- - Example: `GPCRUSC20160929EXP1_1_size_exclusion.aia` or `NA_my_metadata.aia`
+ - Pattern: `<experiment_id>_<sample_name>_<other_user_defined_attributes>.aia/<signal>.cdf`
+ - Example: `GPCRUSC20160929EXP1_impt1000_size_exclusion.aia` or `my_metadata.aia`
  - Note: 
-    - If the `<experiment_id>` and `<well_id>` exist, the file will be automatically associated with the sample with `<experiment_id>` and `<well_id>` values. 
-    - If `NA` is used as a prefix, the asset will be uploaded without any association. Users will have to login to the data browser later to set appropriate sample associated with the asset. 
+    - If the `<experiment_id>` and `<sample_name>` exist, the file will be automatically associated with the sample with `<experiment_id>` and `<sample_name>` values. 
+    - Else, the asset will be uploaded without any association. Users will have to login to the data browser later to set appropriate sample associated with the asset. 
 
 
 ***
