@@ -26,7 +26,9 @@
  - Example: `GPCRUSC20160929EXP1_impt1000_size_exclusion.aia` or `my_metadata.aia`
  - Note: 
     - If the `<experiment_id>` and `<sample_name>` exist, the file will be automatically associated with the sample with `<experiment_id>` and `<sample_name>` values. 
-    - Else, the asset will be uploaded without any association. Users will have to login to the data browser later to set appropriate sample associated with the asset. 
+    - Else, 
+      - If the Agilent SEC configuration is set based on an exported `Sample` csv file from the Data Explorer, then the asset will be associated with the Sample extracted from the `sample_name` in the file metadata.
+      - If there is no sample associated with `<experiment_id>` and `<sample_name>`, then the asset will be uploaded without any association. Users will have to login to the data browser later to set appropriate sample associated with the asset. 
 
 
 ***
