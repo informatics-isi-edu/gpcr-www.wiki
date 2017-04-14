@@ -76,3 +76,6 @@ For `sds_page`, `sec`, and `cpm` assets that were submitted without a proper exp
 * CPM: 
   * [Search for the CPM assets of interest](https://data.gpcrconsortium.org/chaise/search/#1/assets:cpm). Click the individual SEC without any `sample_accession_id`. This will lead to a detailed page associated with the CPM file. Then click **edit record** to assign the sample to the SEC asset. 
   * You can also [search for the experiment that you want to attach the SEC asset to](https://data.gpcrconsortium.org/chaise/search/#1/experiments:experiment). Click on the specific experiment, then use `Add` on top of the CPM table to add the assets. 
+
+## 6. Checking assets summary
+* visit [assets summary](https://data.gpcrconsortium.org/chaise/recordset/#1/assets:assets_summary) for overall status.
