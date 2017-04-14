@@ -78,4 +78,5 @@ For `sds_page`, `sec`, and `cpm` assets that were submitted without a proper exp
   * You can also [search for the experiment that you want to attach the SEC asset to](https://data.gpcrconsortium.org/chaise/search/#1/experiments:experiment). Click on the specific experiment, then use `Add` on top of the CPM table to add the assets. 
 
 ## 6. Checking assets summary
-* visit [assets summary](https://data.gpcrconsortium.org/chaise/recordset/#1/assets:assets_summary) for overall status.
+* visit [assets summary](https://data.gpcrconsortium.org/chaise/recordset/#1/assets:assets_summary) for overall status. Here is an example of the screenshot. 
+![Assets summary screenshot](https://github.com/informatics-isi-edu/gpcr-www/blob/master/wiki-images/assets_summary.png)
