@@ -8,7 +8,11 @@
 ## 1. Create experiments and samples: 
 
 1. [Create New Experiment](https://data.gpcrconsortium.org/chaise/recordedit/#1/experiments:experiment). If you haven't logged in, the app will redirect you to a login page. Please use your globusid to login. 
+
+![Create an experiment](https://github.com/informatics-isi-edu/gpcr-www/blob/master/wiki-images/experiment_create.png?raw=true)
+
 2. Add samples to the experiment by clicking `Add` on top of the sample table on the experiment page. This action will automatically set the proper experiment_id in the sample. You can also create a sample by choosing [`create` then `sample`](https://data.gpcrconsortium.org/chaise/recordedit/#1/experiments:sample) from the menu bar. There are 4 sections on the sample form: 
+
     1. Sample unique name, construct and biomass information. If you plan to use an existing biomass for the experiment, please enter both the construct and existing biomass ids. If you plan to request for the biomass production, please enter the construct id and fill in section 2. 
     2. Biomass Request information. Skip if an existing biomass will be used. 
     3. Experiment detail that will be done to this sample. 
