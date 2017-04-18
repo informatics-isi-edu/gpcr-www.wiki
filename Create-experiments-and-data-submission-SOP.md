@@ -1,3 +1,10 @@
+1. [Create experiments and samples](https://github.com/informatics-isi-edu/gpcr-www/wiki/Create-experiments-and-data-submission-SOP#1-create-experiments-and-samples)
+2. [Submitting request for biomass production](https://github.com/informatics-isi-edu/gpcr-www/wiki/Create-experiments-and-data-submission-SOP#2-submit-request-for-biomass-production)
+3. [Edit the detail of experiments and samples](https://github.com/informatics-isi-edu/gpcr-www/wiki/Create-experiments-and-data-submission-SOP#3-edit-the-detail-of-experiments-and-samples)
+4. [Submit experiment results to IOBox for automatic ingest](https://github.com/informatics-isi-edu/gpcr-www/wiki/Create-experiments-and-data-submission-SOP#4-submit-experiment-results-eg-assets-to-iobox-for-automatic-ingest)
+5. [Modify assets metadata](https://github.com/informatics-isi-edu/gpcr-www/wiki/Create-experiments-and-data-submission-SOP#5-modify-assets-metadata)
+6. [Checking assets summary](https://github.com/informatics-isi-edu/gpcr-www/wiki/Create-experiments-and-data-submission-SOP#6-checking-assets-summary)
+
 ## 1. Create experiments and samples: 
 
 1. [Create New Experiment](https://data.gpcrconsortium.org/chaise/recordedit/#1/experiments:experiment). If you haven't logged in, the app will redirect you to a login page. Please use your globusid to login. 
@@ -12,7 +19,7 @@
 * After the list is reviewed, click `export csv` on the top of the list. 
 * Visit nettrack at [@jeff please fill in the detail] and use the exported csv file as an input to request a batch of biomass production. 
 
-## 3. Edit the detail of experiment samples
+## 3. Edit the detail of experiments and samples
 * The experiments and samples can be edited any time. You can choose [`search->experiment`](https://data.gpcrconsortium.org/chaise/search/#1/experiments:experiment) or [`search->sample`](https://data.gpcrconsortium.org/chaise/search/#1/experiments:sample) from the [menu bar](https://data.gpcrconsortium.org/chaise/search/#1/experiments:experiment) 
 
 ## 4. Submit experiment results (e.g. assets) to iobox for automatic ingest
