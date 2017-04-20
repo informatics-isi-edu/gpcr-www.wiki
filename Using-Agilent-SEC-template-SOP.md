@@ -1,4 +1,4 @@
-![](gpcr-www/wiki-images/AgilentSOP_step_1.png)
+![](https://raw.githubusercontent.com/informatics-isi-edu/gpcr-www/master/wiki-images/AgilentSOP_step_1.png)
 
 ![AgilentScreenshot02](http://br-wiki.usc.edu/images/8/8b/Step_2.png)
 
