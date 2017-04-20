@@ -1,5 +1,5 @@
 ![AgilentScreenshot01](http://br-wiki.usc.edu/images/8/8b/Step_1.png)
-
+![](http://br-wiki.usc.edu/images/8/8b/Step_2.png)
 ![AgilentScreenshot02](http://br-wiki.usc.edu/images/8/8b/Step_2.png)
 
 ![AgilentScreenshot03](http://br-wiki.usc.edu/images/8/8b/Step_3.png)
