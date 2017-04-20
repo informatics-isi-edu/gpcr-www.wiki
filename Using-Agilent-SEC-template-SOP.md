@@ -1,4 +1,4 @@
-1. Download the SEC template from  
+1. Download the SEC template from https://data.gpcrconsortium.org/chaise/search/#1/experiments:sample
 ![Step01](https://raw.githubusercontent.com/informatics-isi-edu/gpcr-www/master/wiki-images/AgilentSOP_step_1.png)
 
 ![Step02](https://raw.githubusercontent.com/informatics-isi-edu/gpcr-www/master/wiki-images/AgilentSOP_step_2.png)
