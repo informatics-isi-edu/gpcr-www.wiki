@@ -1,5 +1,5 @@
 ### 2017-04-17 at USC
-* Official release at USC. Live support is provided through Slack gpcrde channel. 
+* Data Explorer official released at USC. Live support is provided through Slack 'gpcrde' channel. 
 
 ### 2016-10-24 at USC
 * The target, construct, and biomass pages should be sorted differently. For example, the constructs can be sorted based on the date that it was last modified. [_Working on it_]
