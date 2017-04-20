@@ -1,3 +1,6 @@
+### 2017-04-17 at USC
+* Official release at USC. Live support is provided through Slack gpcrde channel. 
+
 ### 2016-10-24 at USC
 * The target, construct, and biomass pages should be sorted differently. For example, the constructs can be sorted based on the date that it was last modified. [_Working on it_]
 * Sorting of biomass and construct title (e.g. IMPT-1000) should be based on actual ID instead of lexical ordering. Eg. IMPT-9000 should appear before IMPT-10000. [_future work_]  
