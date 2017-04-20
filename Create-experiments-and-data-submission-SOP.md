@@ -21,7 +21,8 @@
 ## 2. Submit request for biomass production 
 * [Search for a set of samples that need to have the biomass produced](https://data.gpcrconsortium.org/chaise/search/#1/experiments:sample)
 * After the list is reviewed, click `export csv` on the top of the list. 
-* Visit nettrack at [@jeff please fill in the detail] and use the exported csv file as an input to request a batch of biomass production. 
+* Use the exported csv file as an input to request a batch of biomass production:
+![](https://raw.githubusercontent.com/informatics-isi-edu/gpcr-www/master/wiki-images/step_bio.png) 
 
 ## 3. Edit the detail of experiments and samples
 * The experiments and samples can be edited any time. You can choose [`search->experiment`](https://data.gpcrconsortium.org/chaise/search/#1/experiments:experiment) or [`search->sample`](https://data.gpcrconsortium.org/chaise/search/#1/experiments:sample) from the [menu bar](https://data.gpcrconsortium.org/chaise/search/#1/experiments:experiment) 
