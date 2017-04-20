@@ -1,4 +1,4 @@
-![AgilentScreenshot01](https://c72i.imgup.net/step_10aa5.png)
+![AgilentScreenshot01](gpcr-www/wiki-images/AgilentSOP_step_1.png)
 
 ![AgilentScreenshot02](http://br-wiki.usc.edu/images/8/8b/Step_2.png)
 
