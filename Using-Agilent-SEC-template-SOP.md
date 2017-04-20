@@ -1,14 +1,14 @@
-![](https://raw.githubusercontent.com/informatics-isi-edu/gpcr-www/master/wiki-images/AgilentSOP_step_1.png)
+![Step01](https://raw.githubusercontent.com/informatics-isi-edu/gpcr-www/master/wiki-images/AgilentSOP_step_1.png)
 
-![AgilentScreenshot02](http://br-wiki.usc.edu/images/8/8b/Step_2.png)
+![Step02](https://raw.githubusercontent.com/informatics-isi-edu/gpcr-www/master/wiki-images/AgilentSOP_step_2.png)
 
-![AgilentScreenshot03](http://br-wiki.usc.edu/images/8/8b/Step_3.png)
+![Step03](https://raw.githubusercontent.com/informatics-isi-edu/gpcr-www/master/wiki-images/AgilentSOP_step_3.png)
 
-![AgilentScreenshot04](http://br-wiki.usc.edu/images/8/8b/Step_4.png)
+![Step04](https://raw.githubusercontent.com/informatics-isi-edu/gpcr-www/master/wiki-images/AgilentSOP_step_4.png)
 
-![AgilentScreenshot05](http://br-wiki.usc.edu/images/8/8b/Step_5.png)
+![Step05](https://raw.githubusercontent.com/informatics-isi-edu/gpcr-www/master/wiki-images/AgilentSOP_step_5.png)
 
-![AgilentScreenshot06](http://br-wiki.usc.edu/images/8/8b/Step_6.png)
+![Step06](https://raw.githubusercontent.com/informatics-isi-edu/gpcr-www/master/wiki-images/AgilentSOP_step_6.png)
 
-![AgilentScreenshot07](http://br-wiki.usc.edu/images/8/8b/Step_7.png)
+![Step07](https://raw.githubusercontent.com/informatics-isi-edu/gpcr-www/master/wiki-images/AgilentSOP_step_7.png)
 
