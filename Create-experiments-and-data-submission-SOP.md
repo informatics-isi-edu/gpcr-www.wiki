@@ -21,12 +21,12 @@
 ![Create an experiment](https://github.com/informatics-isi-edu/gpcr-www/blob/master/wiki-images/experiment_detail2.png?raw=true)
 ![Create an experiment](https://github.com/informatics-isi-edu/gpcr-www/blob/master/wiki-images/sample_detail.png?raw=true)
 
-3. Create an experiment or sample by copying the content from an existing record as a starting point. 
-  1. Search for the experiment or sample that you want to copy from.
-  2. On the detail page of the record, click `copy` on top of the page. This will lead you to a new form with the content prefilled by the existing record. 
+3.  Create an experiment or sample by copying the content from an existing record as a starting point. 
+    1. Search for the experiment or sample that you want to copy from.
+    2. On the detail page of the record, click `copy` on top of the page. This will lead you to a new form with the content prefilled by the existing record. 
 
-![Create an experiment](https://github.com/informatics-isi-edu/gpcr-www/blob/master/wiki-images/sample_copy.png?raw=true)
-![Create an experiment](https://github.com/informatics-isi-edu/gpcr-www/blob/master/wiki-images/sample_copy2.png?raw=true)
+![Copy a sample](https://github.com/informatics-isi-edu/gpcr-www/blob/master/wiki-images/sample_copy.png?raw=true)
+![Copied sample](https://github.com/informatics-isi-edu/gpcr-www/blob/master/wiki-images/sample_copy2.png?raw=true)
   
 
 ## 2. Submit request for biomass production 
