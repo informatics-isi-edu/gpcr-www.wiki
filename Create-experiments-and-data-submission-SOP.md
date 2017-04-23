@@ -18,10 +18,15 @@
     3. Experiment detail that will be done to this sample. 
     4. SEC configuration. Enter the configuration detail if you plan to run the sample to the Agilent SEC device. The exported csv file of a set of samples will contain the configuration information that can be imported to the device.
  
+![Create an experiment](https://github.com/informatics-isi-edu/gpcr-www/blob/master/wiki-images/experiment_detail2.png?raw=true)
+![Create an experiment](https://github.com/informatics-isi-edu/gpcr-www/blob/master/wiki-images/sample_detail.png?raw=true)
+
 ## 2. Submit request for biomass production 
 * [Search for a set of samples that need to have the biomass produced](https://data.gpcrconsortium.org/chaise/search/#1/experiments:sample)
 * After the list is reviewed, click `export csv` on the top of the list. 
 * Use the exported csv file as an input to request a batch of biomass production:
+
+![Create an experiment](https://github.com/informatics-isi-edu/gpcr-www/blob/master/wiki-images/sample_export.png?raw=true)
 ![](https://raw.githubusercontent.com/informatics-isi-edu/gpcr-www/master/wiki-images/step_bio.png) 
 
 ## 3. Edit the detail of experiments and samples
