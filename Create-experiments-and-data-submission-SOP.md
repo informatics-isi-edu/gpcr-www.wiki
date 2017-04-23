@@ -21,6 +21,14 @@
 ![Create an experiment](https://github.com/informatics-isi-edu/gpcr-www/blob/master/wiki-images/experiment_detail2.png?raw=true)
 ![Create an experiment](https://github.com/informatics-isi-edu/gpcr-www/blob/master/wiki-images/sample_detail.png?raw=true)
 
+3. Create an experiment or sample by copying the content from an existing record as a starting point. 
+  1. Search for the experiment or sample that you want to copy from.
+  2. On the detail page of the record, click `copy` on top of the page. This will lead you to a new form with the content prefilled by the existing record. 
+
+![Create an experiment](https://github.com/informatics-isi-edu/gpcr-www/blob/master/wiki-images/sample_copy.png?raw=true)
+![Create an experiment](https://github.com/informatics-isi-edu/gpcr-www/blob/master/wiki-images/sample_copy2.png?raw=true)
+  
+
 ## 2. Submit request for biomass production 
 * [Search for a set of samples that need to have the biomass produced](https://data.gpcrconsortium.org/chaise/search/#1/experiments:sample)
 * After the list is reviewed, click `export csv` on the top of the list. 
@@ -30,7 +38,7 @@
 ![](https://raw.githubusercontent.com/informatics-isi-edu/gpcr-www/master/wiki-images/step_bio.png) 
 
 ## 3. Edit the detail of experiments and samples
-* The experiments and samples can be edited any time. You can choose [`search->experiment`](https://data.gpcrconsortium.org/chaise/search/#1/experiments:experiment) or [`search->sample`](https://data.gpcrconsortium.org/chaise/search/#1/experiments:sample) from the [menu bar](https://data.gpcrconsortium.org/chaise/search/#1/experiments:experiment) 
+* The experiments and samples can be edited any time. You can choose [`search->experiment`](https://data.gpcrconsortium.org/chaise/search/#1/experiments:experiment) or [`search->sample`](https://data.gpcrconsortium.org/chaise/search/#1/experiments:sample) from the [menu bar](https://data.gpcrconsortium.org/chaise/search/#1/experiments:experiment). Once the individual record is identified, click the `edit` link on top of the page to edit the content. 
 
 ## 4. Submit experiment results (e.g. assets) to iobox for automatic ingest
 * Contact Jeff Sui to set up a shared folder that you can drop your assets into. 
@@ -85,7 +93,7 @@
 ## 5. Modify assets metadata 
 For `sds_page`, `sec`, and `cpm` assets that were submitted without a proper experiment_accession_id or sample_accession_id, users will need to login to the GPCR Data Explorer to assign them to the right experiments and samples. 
 * SDS Page
-  * [Browse the existing sds_page assets](https://data.gpcrconsortium.org/chaise/search/#1/assets:sds_page)  for unassigned experiment]. 
+  * [Browse the existing sds_page assets](https://data.gpcrconsortium.org/chaise/search/#1/assets:sds_page)  for unassigned experiment. 
   * [Search for the experiment that you want to attach the sds_page to](https://data.gpcrconsortium.org/chaise/search/#1/experiments:experiment). Click on the specific experiment, then use `Add` on top of the sds_page table to add the assets. 
 * SEC: 
   * [Search for the SEC assets of interest](https://data.gpcrconsortium.org/chaise/search/#1/assets:sec). Click the individual SEC without any `sample_accession_id`. This will lead to a detailed page associated with the SEC file. Then click **edit record** to assign the sample to the SEC asset. 
