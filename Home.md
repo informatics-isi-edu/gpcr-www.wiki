@@ -1,7 +1,9 @@
 Welcome to the gpcr-project wiki!
 
-Technical support: **gpcrsupport-l@usc.edu**.
+**Information**
 
-Beginner Guide: [**Download**](https://github.com/informatics-isi-edu/gpcr-www/blob/master/GPCR_Data_Explorer_Guide.docx)
+* Technical support: **gpcrsupport-l@usc.edu**.
 
-How to setup a multiple files upload: [**Video**](https://vimeo.com/304931564)
+* Beginner Guide: [**Download**](https://github.com/informatics-isi-edu/gpcr-www/blob/master/GPCR_Data_Explorer_Guide.docx)
+
+* How to setup a multiple files upload: [**Video**](https://vimeo.com/304931564)
