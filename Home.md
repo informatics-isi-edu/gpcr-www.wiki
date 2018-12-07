@@ -1,4 +1,4 @@
-Welcome to the gpcr-project **Wiki**!
+Welcome to the Data Explorer Wiki!
 
 **Information**
 
