@@ -1,4 +1,4 @@
-Welcome to the gpcr-project wiki! Please select one of the page from the right.
+Welcome to the gpcr-project wiki!
 
 Technical support: **gpcrsupport-l@usc.edu**.
 
