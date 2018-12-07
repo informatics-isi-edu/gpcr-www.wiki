@@ -1,4 +1,4 @@
-Welcome to the gpcr-project wiki!
+Welcome to the gpcr-project **Wiki**!
 
 **Information**
 
